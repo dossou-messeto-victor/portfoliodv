@@ -10,6 +10,3 @@
 | **IA & Data** | Machine Learning | <a href="documents/certificats/ia-data/Certificat_machine_learning.pdf"><img src="documents/certificats/ia-data/Certificat_machine_learning.png" width="200" alt="Machine Learning"></a> |
 | **IA & Data** | Python Analyse de données | <a href="documents/certificats/ia-data/python-analyse-des-donnees.pdf"><img src="documents/certificats/ia-data/python-analyse-des-donnees.png" width="200" alt="Python Analyse"></a> |
 | **Participation** | IPHYC | <a href="documents/participations/Certificate-participation-IPHYC.pdf"><img src="documents/participations/apercu-iphyc.png" width="200" alt="IPHYC"></a> |
-
----
-**CV :** [Télécharger mon CV](documents/CV_DOSSOU_messeto_Victor.pdf)
