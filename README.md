@@ -8,7 +8,7 @@ Passionné par le développement web, la Data Science et l'intelligence artifici
 
 ## 🎓 Mes Certifications
 
-Voici un aperçu de mes certifications. Cliquez sur les images pour ouvrir le document original (PDF ou image en grand).
+Cliquez sur les images pour ouvrir le document original (PDF ou image en grand).
 
 | Domaine | Certification | Aperçu |
 | :--- | :--- | :--- |
@@ -19,7 +19,7 @@ Voici un aperçu de mes certifications. Cliquez sur les images pour ouvrir le do
 | **IA & Data** | Initiez-vous à R (OpenClassrooms) | <a href="documents/certificats/ia-data/Certificat-Initiez_vous_a_R_Openclassrom.pdf"><img src="documents/certificats/ia-data/Certificat-Initiez_vous_a_R_Openclassrom.png" width="200" alt="Initiez-vous à R"></a> |
 | **IA & Data** | Machine Learning | <a href="documents/certificats/ia-data/Certificat_machine_learning.pdf"><img src="documents/certificats/ia-data/Certificat_machine_learning.png" width="200" alt="Machine Learning"></a> |
 | **IA & Data** | Python Analyse de données | <a href="documents/certificats/ia-data/python-analyse-des-donnees.pdf"><img src="documents/certificats/ia-data/python-analyse-des-donnees.png" width="200" alt="Python Analyse"></a> |
-| **Participation** | IPHYC | <a href="documents/participations/Certificate-participation-IPHYC.pdf"><img src="documents/participations/Certificate-participation-IPHYC.png" width="200" alt="IPHYC"></a> |
+| **Participation** | IPHYC | [📄 Ouvrir le PDF](documents/participations/Certificate-participation-IPHYC.pdf) |
 
 ---
 
